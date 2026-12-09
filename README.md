@@ -68,7 +68,7 @@ CodeGuru/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/codeguru_my_project.git
+   git clone https://github.com/vanimeesala7/codeguru_my_project.git
    ```
 
 2. **Move to XAMPP's htdocs folder**
